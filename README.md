@@ -81,6 +81,17 @@ I have hands-on experience in Java, Spring Boot, REST API development, JDBC, Hib
 
 🔗 [View Repository](https://github.com/Sai-manoj-ranga/Automated_ETL_framework)
 
+### 4. Pack and Drop – Backend Logistics Application
+**Technologies:** Java 21, Spring Boot, Spring Data JPA, Hibernate, MySQL, Maven, Postman
+
+- Developed a RESTful backend application for managing logistics and pickup-and-delivery operations.
+- Implemented CRUD REST APIs for Customers, Orders, Drivers, and Deliveries.
+- Followed a layered architecture using Controller, Service, and Repository components.
+- Integrated MySQL database using Spring Data JPA and Hibernate.
+- Tested API endpoints using Postman.
+
+🔗 [View Repository](https://github.com/Sai-manoj-ranga/Pack-and-Drop---Backend-Logistics-Application)
+
 ---
 
 ## 📊 Data Analytics
