@@ -1,6 +1,6 @@
 # Hi, I'm Sai Manoj Ranga 👋
 
-### Java Developer | Backend Development | Spring Boot | Data Analytics
+### Java Full Stack Developer | Java Developer | Backend Development | Spring Boot | Data Analytics
 
 I'm a Computer Science graduate and aspiring Java Developer passionate about building reliable, scalable, and practical software applications.
 
