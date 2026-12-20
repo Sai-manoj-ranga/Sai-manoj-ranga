@@ -94,6 +94,47 @@ I have hands-on experience in Java, Spring Boot, REST API development, JDBC, Hib
 
 ---
 
+## ☕ Java Console Applications & Proof of Concepts
+
+Alongside backend development, I have built Java console-based applications to strengthen my understanding of Core Java, Object-Oriented Programming, business logic, problem-solving, and application development.
+
+### 1. Loan Management System – Java POC
+
+**Technologies:** Core Java, OOP, Scanner, Regular Expressions
+
+- Developed a console-based loan management application supporting seven loan categories, customer validation, loan eligibility checks, interest calculations, and EMI computation.
+
+🔗 [View Repository](https://github.com/Sai-manoj-ranga/Loan_Management_Proof_of_concept)
+
+### 2. Vehicle Rental Application – Java POC
+
+**Technologies:** Core Java, OOP, Java Scanner
+
+- Built a console-based vehicle rental application supporting multiple vehicle categories, vehicle-specific rental calculations, optional driver hiring, multiple bookings, and invoice generation.
+
+🔗 [View Repository](https://github.com/Sai-manoj-ranga/Console_based_Vehicle_Rentals_Application)
+
+### 3. Java Console HR Application
+
+**Technologies:** Core Java, OOP, Scanner
+
+- Developed a console-based HR interaction application demonstrating Java programming fundamentals, user input handling, conditional logic, and HR-related application workflows.
+
+🔗 [View Repository](https://github.com/Sai-manoj-ranga/Java-Console-HR-Application/tree/master)
+
+---
+
+**Core Java Concepts Practiced:**
+
+- Object-Oriented Programming (OOP)
+- Classes and Objects
+- Encapsulation, Inheritance, and Polymorphism
+- Methods and Code Reusability
+- Conditional Statements and Switch
+- Collections and Data Handling
+- Input Validation and Exception Handling
+- Business Logic Implementation
+
 ## 📊 Data Analytics
 
 I am also interested in data analytics and cloud-based data engineering.
