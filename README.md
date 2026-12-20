@@ -174,14 +174,3 @@ I am actively seeking opportunities in:
 
 I'm open to connecting with recruiters, developers, and technology professionals for job opportunities, collaborations, and technical discussions.
 
----
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sai-manoj-ranga&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sai-manoj-ranga&layout=compact&theme=github_dark)
-
----
-
-⭐ Thank you for visiting my profile! Feel free to explore my repositories and connect with me.
